@@ -1,1 +1,0 @@
-../../modules/emacs/spacemacs
